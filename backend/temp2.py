@@ -1,0 +1,9 @@
+app
+lancedb_data
+quickgrab.db
+requirements.txt
+temp.py
+temp2.py
+test.db
+tests
+venv

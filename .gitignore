@@ -1,0 +1,15 @@
+/backend/app/api/routers/__pycache__
+/backend/app/core/__pycache__
+/backend/app/db/__pycache__
+/backend/app/llm/__pycache__
+/backend/app/schemas/__pycache__
+/backend/app/models/__pycache__
+/backend/venv
+backend/app/__pycache__/main.cpython-312.pyc
+backend/app/__pycache__/__init__.cpython-312.pyc
+backend/app/services/__pycache__/__init__.cpython-312.pyc
+backend/app/services/__pycache__/growth_engine.cpython-312.pyc
+backend/app/services/__pycache__/reward_engine.cpython-312.pyc
+backend/app/services/__pycache__/ai_copy_service.cpython-312.pyc
+backend/app/services/__pycache__/embedding_service.cpython-312.pyc
+backend/tests/__pycache__/test_api.cpython-312-pytest-9.0.2.pyc
